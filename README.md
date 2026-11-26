@@ -1,5 +1,7 @@
 # 小游戏
 
+作者：末地凋零
+
 独立的 Cortico World 扩展。安装后在「World 扩展」启用「小游戏」，打开其 WebUI 页面。
 
 打开 Cortico WebUI 的「小游戏」页面，选择掷骰子、抛硬币、猜拳或飞行棋。各游戏分别显示历史记录，涵盖 WebUI、QQ 指令与对话工具中已经完成的对局。记录保存在当前部署的 `data/qiqi-mini-games/history.sqlite`，重启后仍可查看。
