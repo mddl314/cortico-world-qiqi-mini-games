@@ -1,0 +1,20 @@
+{
+  "name": "cortico-world-qiqi-mini-games",
+  "version": "0.11.0",
+  "type": "module",
+  "description": "Cortico 跑团棋盘，附暗黑调查模组《莫尔的账》、角色卡与第四版入门速查。支持 GM / 玩家 / Bot、四幕存档和 Agent 交接，另有飞行棋、掷骰、硬币与猜拳。",
+  "keywords": ["cortico-world"],
+  "license": "UNLICENSED",
+  "repository": { "type": "git", "url": "git+https://github.com/mddl314/cortico-world-qiqi-mini-games.git" },
+  "exports": "./index.js",
+  "files": ["index.js", "games.js", "flight.js", "tabletop.js", "tabletop-tools.js", "handoff.js", "skills", "starter", "ENV_PROMPT.md", "describe.json", "README.md", "CHANGELOG.md", "webui.js", "webui.css", "coin-art.png"],
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "小游戏",
+    "tags": ["game", "im", "qq"],
+    "describe": "describe.json",
+    "webUiClient": "webui.js",
+    "webUiStyle": "webui.css"
+  }
+}
